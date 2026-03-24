@@ -1,0 +1,129 @@
+- generic [ref=e2]:
+  - navigation [ref=e3]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - link "RP REVIEWPILOT QR" [ref=e8] [cursor=pointer]:
+          - /url: http://127.0.0.1:58332/dashboard
+          - generic [ref=e9]:
+            - generic [ref=e10]: RP
+            - generic [ref=e11]:
+              - generic [ref=e12]: REVIEWPILOT
+              - generic [ref=e13]: QR
+        - generic [ref=e14]:
+          - link "Overview" [ref=e15] [cursor=pointer]:
+            - /url: http://127.0.0.1:58332/dashboard
+          - link "QR Codes" [ref=e16] [cursor=pointer]:
+            - /url: http://127.0.0.1:58332/dashboard/qr-codes
+          - link "Customers" [ref=e17] [cursor=pointer]:
+            - /url: http://127.0.0.1:58332/dashboard/customers
+          - link "Campaigns" [ref=e18] [cursor=pointer]:
+            - /url: http://127.0.0.1:58332/dashboard/campaigns
+          - link "Feedback" [ref=e19] [cursor=pointer]:
+            - /url: http://127.0.0.1:58332/dashboard/feedback
+          - link "Settings" [ref=e20] [cursor=pointer]:
+            - /url: http://127.0.0.1:58332/dashboard/settings
+          - link "Billing" [ref=e21] [cursor=pointer]:
+            - /url: http://127.0.0.1:58332/dashboard/billing
+      - button "isuru Igu Shop" [ref=e25] [cursor=pointer]:
+        - generic [ref=e26]:
+          - generic [ref=e27]: isuru
+          - generic [ref=e28]: Igu Shop
+        - img [ref=e30]
+  - banner [ref=e32]:
+    - generic [ref=e34]:
+      - generic [ref=e35]:
+        - paragraph [ref=e36]: Overview
+        - heading "Igu Shop" [level=2] [ref=e37]
+      - generic [ref=e38]: Growth plan
+  - main [ref=e39]:
+    - generic [ref=e40]:
+      - generic [ref=e41]:
+        - generic [ref=e42]:
+          - paragraph [ref=e43]: Customers
+          - paragraph [ref=e44]: "1"
+          - paragraph [ref=e45]: 1 / 1000 used on this plan.
+        - generic [ref=e46]:
+          - paragraph [ref=e47]: QR scans
+          - paragraph [ref=e48]: "1"
+          - paragraph [ref=e49]: Public funnel visits recorded from live QR links.
+        - generic [ref=e50]:
+          - paragraph [ref=e51]: QR codes
+          - paragraph [ref=e52]: "1"
+          - paragraph [ref=e53]: "Limit: 5"
+        - generic [ref=e54]:
+          - paragraph [ref=e55]: Ratings captured
+          - paragraph [ref=e56]: "1"
+          - paragraph [ref=e57]: 0 positive rating(s) so far.
+        - generic [ref=e58]:
+          - paragraph [ref=e59]: Private feedback
+          - paragraph [ref=e60]: "1"
+          - paragraph [ref=e61]: Negative submissions delivered privately to the owner.
+        - generic [ref=e62]:
+          - paragraph [ref=e63]: Review campaigns sent
+          - paragraph [ref=e64]: "0"
+          - paragraph [ref=e65]: 0 email(s) sent with 0 click(s).
+        - generic [ref=e66]:
+          - paragraph [ref=e67]: Win-back campaigns sent
+          - paragraph [ref=e68]: "0"
+          - paragraph [ref=e69]: 0 email(s) sent with 0 click(s).
+      - generic [ref=e70]:
+        - generic [ref=e71]:
+          - generic [ref=e72]:
+            - generic [ref=e73]:
+              - heading "Business setup" [level=3] [ref=e74]
+              - paragraph [ref=e75]: Core business details configured during onboarding.
+            - link "View record" [ref=e76] [cursor=pointer]:
+              - /url: http://127.0.0.1:58332/businesses/2
+          - generic [ref=e77]:
+            - generic [ref=e78]:
+              - term [ref=e79]: Google review URL
+              - definition [ref=e80]: https://g.page/r/CRIn_XE5e7K6EAE/review
+            - generic [ref=e81]:
+              - term [ref=e82]: Branding removal
+              - definition [ref=e83]: Included
+        - generic [ref=e84]:
+          - heading "Recent QR activity" [level=3] [ref=e85]
+          - generic [ref=e87]:
+            - paragraph [ref=e88]: 1 star rating
+            - paragraph [ref=e89]: Counter • 32 minutes ago
+      - generic [ref=e90]:
+        - generic [ref=e91]:
+          - heading "Recent customers" [level=3] [ref=e92]
+          - generic [ref=e94]:
+            - paragraph [ref=e95]: test add customer test
+            - paragraph [ref=e96]: test@igu.com
+        - generic [ref=e97]:
+          - heading "Opted out" [level=3] [ref=e98]
+          - paragraph [ref=e99]: "0"
+          - paragraph [ref=e100]: Customers marked to avoid future outreach.
+        - generic [ref=e101]:
+          - heading "Inactive customers" [level=3] [ref=e102]
+          - paragraph [ref=e103]: "0"
+          - paragraph [ref=e104]: No visit recorded in the last 90 days.
+        - generic [ref=e105]:
+          - heading "Recent campaigns" [level=3] [ref=e106]
+          - paragraph [ref=e108]: Campaign activity will appear here after your first review request send.
+        - generic [ref=e109]:
+          - heading "Recent win-back campaigns" [level=3] [ref=e110]
+          - paragraph [ref=e112]: Win-back activity will appear here after your first comeback send.
+        - generic [ref=e113]:
+          - heading "Recent activity" [level=3] [ref=e114]
+          - generic [ref=e115]:
+            - generic [ref=e116]:
+              - paragraph [ref=e117]: Scheduled subscription cancellation at period end.
+              - paragraph [ref=e118]: billing / cancelled • 1 minute ago
+            - generic [ref=e119]:
+              - paragraph [ref=e120]: Scheduled subscription cancellation at period end.
+              - paragraph [ref=e121]: billing / cancelled • 4 minutes ago
+            - generic [ref=e122]:
+              - paragraph [ref=e123]: Started Growth checkout.
+              - paragraph [ref=e124]: billing / checkout_started • 8 minutes ago
+            - generic [ref=e125]:
+              - paragraph [ref=e126]: Started Growth checkout.
+              - paragraph [ref=e127]: billing / checkout_started • 8 minutes ago
+            - generic [ref=e128]:
+              - paragraph [ref=e129]: Started Growth checkout.
+              - paragraph [ref=e130]: billing / checkout_started • 8 minutes ago
+            - generic [ref=e131]:
+              - paragraph [ref=e132]: Started Growth checkout.
+              - paragraph [ref=e133]: billing / checkout_started • 9 minutes ago
